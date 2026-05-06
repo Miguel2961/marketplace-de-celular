@@ -1,0 +1,11 @@
+*{
+
+  font-family: "Sora", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+
+}
+ body{
+    /*background-image: url(../public/imagenes/fondos-pantalla-apple.webp);*/
+     background: linear-gradient(to right,rgb(108, 108, 245),rgb(242, 102, 51), rgb(242, 217, 51)) ;
+ }
