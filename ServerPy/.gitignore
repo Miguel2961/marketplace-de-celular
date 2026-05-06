@@ -12,3 +12,6 @@ env/
 # Archivos del sistema
 .DS_Store
 
+#video
+*.mp4
+*.avi  
